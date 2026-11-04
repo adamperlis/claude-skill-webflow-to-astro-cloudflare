@@ -45,7 +45,7 @@ as a proposal instead.
 **Easiest — as a plugin, right inside Claude Code:**
 
 ```
-/plugin marketplace add adamperlis/claude-skill-webflow-to-astro
+/plugin marketplace add adamperlis/claude-skill-webflow-to-astro-cloudflare
 /plugin install webflow-to-astro@webflow-to-astro
 ```
 
@@ -55,7 +55,7 @@ Then start a new session. To pull future improvements:
 **Alternative — clone into your skills folder (plain git, updatable with `git pull`):**
 
 ```bash
-git clone https://github.com/adamperlis/claude-skill-webflow-to-astro ~/.claude/skills/webflow-to-astro
+git clone https://github.com/adamperlis/claude-skill-webflow-to-astro-cloudflare ~/.claude/skills/webflow-to-astro
 ```
 
 Either way, the skill triggers when you talk about leaving Webflow, or invoke it with

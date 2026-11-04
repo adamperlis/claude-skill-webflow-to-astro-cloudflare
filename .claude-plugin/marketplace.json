@@ -9,7 +9,7 @@
       "description": "Move a Webflow site to Astro + Tailwind on Cloudflare Pages, page for page: same URLs and head tags, with forms, CMS, redirects, DNS and email moved too.",
       "source": "./",
       "category": "development",
-      "homepage": "https://github.com/adamperlis/claude-skill-webflow-to-astro"
+      "homepage": "https://github.com/adamperlis/claude-skill-webflow-to-astro-cloudflare"
     }
   ]
 }
