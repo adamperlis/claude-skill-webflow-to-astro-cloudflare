@@ -518,7 +518,15 @@ See `references/cms.md`. The short version:
   status codes with curl before trusting a surprise.
 - **Lighthouse:** run it in a clean headless Chrome
   (`scripts/lighthouse.sh https://<project>.pages.dev /about …`). Browser
-  extensions inflate TBT and fail Best Practices. Usual fixes:
+  extensions inflate TBT and fail Best Practices. Run it on mobile too
+  (`LH_FORM=mobile scripts/lighthouse.sh …`), then check the key pages on
+  PageSpeed Insights, mobile tab: it runs on Google's servers, draws WebGL
+  in software, and is the score Google's mobile index and the client see.
+  Usual fixes:
+  - **WebGL or canvas heroes:** if mobile TBT jumps, render the scene in a
+    worker on an `OffscreenCanvas`, import Three.js only in the worker,
+    decode its textures there, and keep the page script to a small
+    bootstrap. Plain Three.js, not React Three Fiber, inside the worker.
   - **LCP:** don't put a reveal on the LCP heading.
   - **Videos:** lazy-load any video below the fold.
   - **Contrast:** use a dark backdrop under hero videos (Lighthouse measures
